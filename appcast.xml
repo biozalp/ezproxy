@@ -5,7 +5,7 @@
         <item>
             <title>1.1.4</title>
             <pubDate>Wed, 02 Dec 2026 14:40:12 +0100</pubDate>
-            <link>https://github.com/biozalp/ezproxy-releases</link>
+            <link>https://github.com/biozalp/ezproxy</link>
             <sparkle:version>6</sparkle:version>
             <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -34,7 +34,7 @@ connects to OpenVPN servers with two-factor sign-in.
 Open **EZProxy.dmg** and drag EZProxy onto Applications. It needs macOS 14 or later, on Apple silicon or
 Intel. `OpenVPN-sources.tar.gz` is the source code of the OpenVPN inside the app.
 ]]></description>
-            <enclosure url="https://github.com/biozalp/ezproxy-releases/releases/download/v1.1.4/EZProxy.dmg" length="9942130" type="application/octet-stream" sparkle:edSignature="8gXV4h7Hl4Q2ABZi4bQe7NK7tXYTKPb4qMT9ZXKNBwYRIxQgGKtCE4U7doOjDyOvqub9v1OKJe7F6UntW9RaBQ=="/>
+            <enclosure url="https://github.com/biozalp/ezproxy/releases/download/v1.1.4/EZProxy.dmg" length="9942130" type="application/octet-stream" sparkle:edSignature="8gXV4h7Hl4Q2ABZi4bQe7NK7tXYTKPb4qMT9ZXKNBwYRIxQgGKtCE4U7doOjDyOvqub9v1OKJe7F6UntW9RaBQ=="/>
         </item>
     </channel>
 </rss>

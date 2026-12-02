@@ -5,7 +5,7 @@
 <p align="center">A Mac menu-bar app that turns a proxy on and off for the whole Mac, and connects to OpenVPN
 servers with two-factor sign-in.</p>
 
-<p align="center"><b><a href="https://github.com/biozalp/ezproxy-releases/releases/latest/download/EZProxy.dmg">Download EZProxy</a></b>
+<p align="center"><b><a href="https://github.com/biozalp/ezproxy/releases/latest/download/EZProxy.dmg">Download EZProxy</a></b>
 · <a href="../../releases">All versions</a></p>
 
 ## Install
