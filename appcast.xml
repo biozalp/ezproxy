@@ -1,0 +1,40 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>EZProxy</title>
+        <item>
+            <title>1.1.4</title>
+            <pubDate>Wed, 02 Dec 2026 14:40:12 +0100</pubDate>
+            <link>https://github.com/biozalp/ezproxy-releases</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[The first version published here. EZProxy turns a proxy on and off for the whole Mac from the menu bar, and
+connects to OpenVPN servers with two-factor sign-in.
+
+### New
+
+- **Updates.** EZProxy checks for a new version once a day and offers to install it. **Check for Updates…** at
+  the bottom of its panel checks right away. Versions before this one can't update themselves, so install
+  this one by hand.
+- A new app icon, and an install window in the DMG.
+
+### Fixed
+
+- When the VPN server goes away, EZProxy asks you to sign in again in a window that stays in front of other
+  apps, instead of sitting at "Waiting for you to sign in". If you miss it, the VPN row has a
+  **Show Sign-In Window** link.
+- A one-time code typed while the server was still down is no longer retried until it expires: you're asked
+  for a new one.
+- A remembered password is used on every reconnect, not only the first.
+- **Cancel** in the sign-in window just switches the VPN off.
+
+### Install
+
+Open **EZProxy.dmg** and drag EZProxy onto Applications. It needs macOS 14 or later, on Apple silicon or
+Intel. `OpenVPN-sources.tar.gz` is the source code of the OpenVPN inside the app.
+]]></description>
+            <enclosure url="https://github.com/biozalp/ezproxy-releases/releases/download/v1.1.4/EZProxy.dmg" length="9942130" type="application/octet-stream" sparkle:edSignature="8gXV4h7Hl4Q2ABZi4bQe7NK7tXYTKPb4qMT9ZXKNBwYRIxQgGKtCE4U7doOjDyOvqub9v1OKJe7F6UntW9RaBQ=="/>
+        </item>
+    </channel>
+</rss>
